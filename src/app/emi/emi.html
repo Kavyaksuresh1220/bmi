@@ -1,0 +1,42 @@
+<div class="container bg-light border text-center p-5 my-5 w-50">
+
+  <h1 class="text-center my-3">BMI CALCULATOR</h1>
+
+  <form (ngSubmit)="calculateBMI()">
+
+    <!-- Height -->
+    <div class="mb-3">
+      <label class="form-label">Height (cm)</label>
+      <input
+        [(ngModel)]="height"
+        type="number"
+        name="height"
+        class="form-control"
+        placeholder="Enter height in cm"
+        required
+      >
+    </div>
+
+    <!-- Weight -->
+    <div class="mb-3">
+      <label class="form-label">Weight (kg)</label>
+      <input
+        [(ngModel)]="weight"
+        type="number"
+        name="weight"
+        class="form-control"
+        placeholder="Enter weight in kg"
+        required
+      >
+    </div>
+
+    <button class="btn btn-outline-dark">Calculate BMI</button>
+  </form>
+
+  <!-- Result -->
+  <div *ngIf="bmi" class="mt-4">
+    <h4>Your BMI: {{ bmi  }}</h4>
+    <h5>Status: {{ result }}</h5>
+  </div>
+
+</div>

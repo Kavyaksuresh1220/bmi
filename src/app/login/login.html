@@ -1,0 +1,47 @@
+
+
+<div class="container bg-light border text-center p-5 my-5 w-50">
+     
+    <form (ngSubmit)="login()">
+  <h1 class="text-center my-3">LOGIN</h1>
+  
+  <!-- Email -->
+  <div class="mb-3">
+    <label for="email" class="form-label ">Email address</label>
+    <input
+    [(ngModel)]="email"
+      type="email"
+      class="form-control"
+      id="email"
+      name="email"
+      aria-describedby="emailHelp"
+      placeholder="Enter your email"
+      required
+    >
+    
+  </div>
+
+  <!-- Password -->
+  <div class="mb-3">
+    <label for="password" class="form-label">Password</label>
+    <input
+    [(ngModel)]="password"
+      type="password"
+      class="form-control"
+      id="password"
+      name="password"
+      placeholder="Enter password"
+      required
+    >
+  </div>
+
+  
+
+  <!-- Submit -->
+  <button class="btn btn-outline-dark">Login</button>
+</form>
+    
+</div>
+
+
+
